@@ -1,0 +1,12 @@
+services:
+  radarr:
+    image: linuxserver/radarr:version-7.0.3.10918
+    restart: unless-stopped
+    ports:
+      - "7878:7878"
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./app-data:/config
